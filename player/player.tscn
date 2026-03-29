@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dgw65r8fhiev0"]
+
+[ext_resource type="Texture2D" uid="uid://bux6yiokufife" path="res://icon.svg" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://dc2wto3qvlhjn" path="res://player/player.gd" id="1_rkbax"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rkbax"]
+size = Vector2(120, 117)
+
+[node name="Player" type="RigidBody2D" unique_id=1705870208]
+mass = 2.0
+gravity_scale = 1.5
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1_rkbax")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=231286694]
+texture = ExtResource("1_oul6g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2081454012]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_rkbax")
+
+[node name="GroundRay" type="RayCast2D" parent="." unique_id=1572088981]
+target_position = Vector2(0, 73.585)

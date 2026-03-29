@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dg35qmyn8x0yg"]
+
+[ext_resource type="Texture2D" uid="uid://bux6yiokufife" path="res://icon.svg" id="1_wc0jx"]
+
+[sub_resource type="GDScript" id="GDScript_wc0jx"]
+script/source = "extends RigidBody2D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _physics_process(delta: float) -> void:
+	if Input.is_action_just_pressed(\"ui_accept\"):
+		apply_central_impulse(Vector2.UP * 200)
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4gd2h"]
+radius = 65.00769
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=342209843]
+script = SubResource("GDScript_wc0jx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1021452497]
+texture = ExtResource("1_wc0jx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1120854657]
+shape = SubResource("CircleShape2D_4gd2h")

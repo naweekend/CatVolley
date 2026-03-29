@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://c0pi1y1lh6g1c"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_u5ejg"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_a26s7"]
+distance = 21.0
+
+[node name="Court" type="Node2D" unique_id=757274354]
+
+[node name="Walls" type="StaticBody2D" parent="." unique_id=1367891093]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls" unique_id=96259]
+position = Vector2(0, 401)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_u5ejg")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Walls" unique_id=2125346864]
+position = Vector2(0, 401)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_u5ejg")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Walls" unique_id=1852670898]
+position = Vector2(1920, 516)
+rotation = -1.5707964
+shape = SubResource("WorldBoundaryShape2D_u5ejg")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Walls" unique_id=104778122]
+position = Vector2(960, -689)
+rotation = 3.1415927
+shape = SubResource("WorldBoundaryShape2D_u5ejg")
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=1028412588]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1727966385]
+position = Vector2(958, 980)
+shape = SubResource("WorldBoundaryShape2D_a26s7")

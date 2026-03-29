@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://jowlg45pti5d"]
+
+[ext_resource type="Texture2D" uid="uid://bux6yiokufife" path="res://icon.svg" id="1_6plaf"]
+[ext_resource type="Script" uid="uid://2d5f01uw8o3d" path="res://ball/ball.gd" id="1_pwunn"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pwunn"]
+bounce = 0.85
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pwunn"]
+size = Vector2(120, 117)
+
+[node name="Ball" type="RigidBody2D" unique_id=1574346094]
+physics_material_override = SubResource("PhysicsMaterial_pwunn")
+script = ExtResource("1_pwunn")
+bounce_strength = null
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=932686773]
+texture = ExtResource("1_6plaf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1342987464]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_pwunn")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

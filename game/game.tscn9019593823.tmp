@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cp3r8v2f22puf"]
+
+[ext_resource type="PackedScene" uid="uid://c0pi1y1lh6g1c" path="res://court/court.tscn" id="1_l1rk1"]
+[ext_resource type="PackedScene" uid="uid://dgw65r8fhiev0" path="res://player/player.tscn" id="2_vasa2"]
+[ext_resource type="PackedScene" uid="uid://jowlg45pti5d" path="res://ball/ball.tscn" id="4_4fuuu"]
+
+[node name="Game" type="Node2D" unique_id=875963859]
+
+[node name="Court" parent="." unique_id=757274354 instance=ExtResource("1_l1rk1")]
+
+[node name="Player1" parent="." unique_id=1705870208 instance=ExtResource("2_vasa2")]
+position = Vector2(493, 855)
+
+[node name="Player2" parent="." unique_id=983378385 instance=ExtResource("2_vasa2")]
+position = Vector2(1533, 855)
+player_idx = 2
+
+[node name="Ball" parent="." unique_id=1574346094 instance=ExtResource("4_4fuuu")]
+position = Vector2(285, 217)
